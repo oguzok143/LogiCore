@@ -1,0 +1,4 @@
+/home/student/RiderProjects/LogiCore/LogiCore/obj/Debug/net9.0/LogiCore.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/RiderProjects/LogiCore/LogiCore/obj/Debug/net9.0/LogiCore.AssemblyInfoInputs.cache
+/home/student/RiderProjects/LogiCore/LogiCore/obj/Debug/net9.0/LogiCore.AssemblyInfo.cs
+/home/student/RiderProjects/LogiCore/LogiCore/obj/Debug/net9.0/LogiCore.csproj.CoreCompileInputs.cache
